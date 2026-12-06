@@ -80,3 +80,8 @@ npm run build
 ```
 
 Cloudflare Pages build output: `dist`. Pages Function source: `functions/api/tides.js`.
+
+
+## Ownership and brand credit
+
+The public website identifies the platform as “Owned and developed by Life With Sol” in the footer and About section. This is a brand attribution statement; it does not itself register a trademark or establish legal ownership where rights have not otherwise been assigned. Keep dated copies of source code and design assets, and obtain appropriate legal advice on trademark registration and IP ownership before commercial launch.
